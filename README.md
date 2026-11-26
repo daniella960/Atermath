@@ -77,22 +77,6 @@ json
 }
 Deploying
 
-The site deploys automatically whenever something changes on the main branch of this repo.
 
-To change something:
-
-Open the file on GitHub and click ✏️ Edit
-Make the change and click Commit changes
-Netlify rebuilds and publishes in 1–2 minutes (check the Deploys page)
-
-⚠️ Don't use Netlify Drop for this site. Drop only uploads the website pages, not the server function, so saving to accounts would stop working.
-
-Netlify settings
-Build command: (empty)
-Publish directory: public
-Identity: enabled. Turn on Autoconfirm if you want new users to log in without confirming their email first.
-Roadmap ideas
-[ ] Repeating bills (rent, internet, phone) added automatically each month
-[ ] Extra income (freelance, side business) that adds to what's left
 [ ] No-spend streak 🔥
 [ ] Install on the phone home screen like a real app (PWA)
